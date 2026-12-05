@@ -1,0 +1,10 @@
+# Badge colors and links for the "abbr" field of entries in _bibliography/papers.bib
+"arXiv":
+  url: https://arxiv.org/
+  color: "#b31b1b"
+
+"SysCon":
+  color: "#00629b"
+
+"AMU":
+  url: https://www.univ-amu.fr/

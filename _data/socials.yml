@@ -1,0 +1,8 @@
+# this file contains the social media links and usernames of the author
+# the socials will be displayed in the order they are defined here
+# for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
+email: serkan.od@hotmail.fr # shown spam-protected, because protect_email is true in _config.yml
+linkedin_username: serkan-odabas-774144113 # your LinkedIn user name
+work_url: https://www.valeo.com/en/valeo-ai # the Valeo.ai team page
+# scholar_userid: # your Google Scholar ID (the "user=" value in your profile URL) to add a Scholar icon
+# orcid_id: # your ORCID iD
