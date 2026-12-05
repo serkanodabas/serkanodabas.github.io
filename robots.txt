@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://serkanodabas.github.io/sitemap.xml
